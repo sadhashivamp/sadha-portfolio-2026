@@ -234,6 +234,11 @@
     gap: 20px;
   }
 
+  /* Odd last card (e.g. 3rd company) spans full width */
+  .exp-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .exp-title {
     font-size: 48px;
   }
