@@ -65,8 +65,8 @@ const Hero = () => {
           {/* Enhanced Buttons */}
           <div className="hero__buttons">
             <a
-              href={`${process.env.PUBLIC_URL}/MyResume.pdf`}
-              download="Sadha_Sivam_Resume.pdf"
+              href={`${process.env.PUBLIC_URL}/SeniorFrontendDev.pdf`}
+              download="Sadha_Shivam_Pendem_Resume.pdf"
               className="hero__btn hero__btn--primary"
             >
               <Download size={18} />
