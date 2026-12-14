@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/sadha-portfolio-2026/static/css/main.928bcbcb.css",
-    "main.js": "/sadha-portfolio-2026/static/js/main.b665cab9.js",
+    "main.js": "/sadha-portfolio-2026/static/js/main.a699663d.js",
     "static/js/453.e2570d26.chunk.js": "/sadha-portfolio-2026/static/js/453.e2570d26.chunk.js",
     "static/media/sada.png": "/sadha-portfolio-2026/static/media/sada.a4155c04074aaa7bc490.png",
     "static/media/profile_sadha.png": "/sadha-portfolio-2026/static/media/profile_sadha.d20aff4ffa715774b43b.png",
     "index.html": "/sadha-portfolio-2026/index.html",
     "main.928bcbcb.css.map": "/sadha-portfolio-2026/static/css/main.928bcbcb.css.map",
-    "main.b665cab9.js.map": "/sadha-portfolio-2026/static/js/main.b665cab9.js.map",
+    "main.a699663d.js.map": "/sadha-portfolio-2026/static/js/main.a699663d.js.map",
     "453.e2570d26.chunk.js.map": "/sadha-portfolio-2026/static/js/453.e2570d26.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.928bcbcb.css",
-    "static/js/main.b665cab9.js"
+    "static/js/main.a699663d.js"
   ]
 }
