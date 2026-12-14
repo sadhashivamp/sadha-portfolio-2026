@@ -48,8 +48,10 @@ const Education = () => (
               </div>
               
               <div className="edu-card__meta">
-                {edu.type === 'completed' 
-                  ? `Graduated: ${edu.year} | CGPA: ${edu.score}` 
+                {edu.type === 'completed'
+                  ? (edu.score
+                      ? `Graduated: ${edu.year} | CGPA: ${edu.score}`
+                      : `Completed | ${edu.duration}`)
                   : `Duration: ${edu.duration}`
                 }
               </div>
