@@ -10,9 +10,9 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/sadha-shivam-pendem-764358372/",
   github: "https://github.com/sadhashivamp",
   resumeLink: "/resume.pdf",
-  yearsOfExperience: "5",
+  yearsOfExperience: "4",
   projectsCompleted: 10,
-  companiesWorked: 3,
+  companiesWorked: 2,
   languages: ["English", "Hindi", "Telugu"]
 };
 
@@ -20,7 +20,7 @@ export const heroData = {
   badge: "AVAILABLE FOR OPPORTUNITIES",
   title: ["REACT", "FRONTEND DEVELOPER"],
   subtitle: "Senior Associate Consultant at Infosys",
-  description: "Frontend Engineer with 5+ years of experience building scalable web applications. Specialized in React.js, Next.js, and Redux Toolkit with a track record of delivering enterprise-grade solutions.",
+  description: "Frontend Engineer with 4+ years of experience building scalable web applications. Specialized in React.js, Next.js, and Redux Toolkit with a track record of delivering enterprise-grade solutions.",
   techStack: ["React.js", "Next.js", "Redux Toolkit", "TypeScript", "JavaScript"]
 };
 
@@ -65,24 +65,6 @@ export const experiences = [
       "Created reusable components and maintained component library for consistent UI across projects"
     ],
     technologies: ["React.js", "Redux Toolkit", "TypeScript", "Material-UI", "Jest", "Enzyme", "REST APIs"],
-    award: null
-  },
-  {
-    id: 3,
-    role: "React.js Developer",
-    company: "EngineersHub",
-    location: "Hyderabad, India",
-    period: "September 2020 – February 2022",
-    type: "Full-time",
-    achievements: [
-      "Developed user interfaces and frontend features with React.js, JavaScript, HTML, and CSS aligned with project objectives and design requirements",
-      "Worked closely with senior developers to turn design mock-ups and wireframes into responsive, visually consistent web applications",
-      "Created and maintained reusable React components following best practices, promoting code reuse and scalability across projects",
-      "Applied Higher-Order Components (HOCs), custom hooks, and Context API to improve code structure and application performance",
-      "Managed application state with React state and props, and integrated components with backend APIs for dynamic data display",
-      "Partnered with designers, backend developers, and project managers to deliver high-quality releases on schedule"
-    ],
-    technologies: ["React.js", "JavaScript", "HTML5", "CSS3", "Context API", "REST APIs"],
     award: null
   }
 ];
