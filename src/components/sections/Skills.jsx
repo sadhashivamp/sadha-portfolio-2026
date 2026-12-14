@@ -2,7 +2,7 @@ import React from 'react';
 import { skills } from '../../data/personalInfo';
 import '../../styles/skills.css';
 
-const iconMap = { 'Frontend Core': '⚡', 'UI Frameworks': '🎨', 'Tools & Platforms': '🛠️', 'Testing': '✓' };
+const iconMap = { 'Frontend Core': '⚡', 'UI Frameworks': '🎨', 'Data & AI/ML': '🤖', 'Tools & Platforms': '🛠️', 'Testing': '✓' };
 const colorMap = { cyan: 'skill-card__icon--cyan', purple: 'skill-card__icon--purple', pink: 'skill-card__icon--pink', green: 'skill-card__icon--green' };
 
 const Skills = () => (
