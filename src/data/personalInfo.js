@@ -147,17 +147,15 @@ export const skills = [
     color: "purple"
   },
   {
-    category: "Programming & AI/ML Learning",
+    category: "Data & AI/ML",
     items: [
       "Python",
       "SQL",
       "NumPy",
       "Pandas",
-      "Machine Learning Fundamentals",
-      "AI/ML Concepts",
-      "Data Analysis Basics"
+      "Machine Learning Fundamentals"
     ],
-    color: "orange"
+    color: "cyan"
   },
   {
     category: "Tools & Platforms",
@@ -204,10 +202,10 @@ export const education = [
     location: "Online (IIT Patna & Masai)",
     year: "2026",
     duration: "February 2026 – August 2026",
-    description: "Comprehensive training in AI/ML fundamentals, neural networks, deep learning, and practical applications through IIT Patna's academic rigor combined with Masai School's hands-on industry approach",
+    description: "Completed AI/ML fundamentals program covering Python, NumPy, Pandas, SQL, and Machine Learning fundamentals, combining IIT Patna's academic rigor with Masai School's hands-on industry approach",
     icon: "🤖",
-    type: "ongoing",
-    status: "Ongoing",
+    type: "completed",
+    status: "Completed",
     partners: ["IIT Patna", "Masai School"]
   }
 ];
